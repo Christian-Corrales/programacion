@@ -59,3 +59,5 @@ while opcion != "0":
 
     else:
         print("Opción no válida")
+
+# Modificación para comprobar las diferencias con Git
