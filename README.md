@@ -10,7 +10,7 @@ Este repositorio contiene los ejercicios realizados en el módulo de Programaci�
 | Carpeta | Contenido |
 |---|---|
 | `ut01/` | Ejercicios de la unidad 1. |
-| `ut02/` | Ejercicios de la unidad 2 y ejercicios mejorados. |
+| `ut02/` | Ejercicios de la unidad 2 y correcciones pendientes. |
 
 ## Cómo ejecutar los ejercicios
 
