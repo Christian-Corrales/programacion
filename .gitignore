@@ -1,0 +1,12 @@
+# Entornos virtuales
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Configuración de PyCharm
+.idea/
+
+# Archivos con información privada
+.env
