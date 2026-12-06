@@ -28,6 +28,6 @@ Para ejecutarlos, es necesario tener Python instalado y crear un entorno virtual
 
 El entorno virtual no se incluye en el repositorio porque está excluido mediante `.gitignore`.
 
-## Control de versiones
+## Control de versiones - rama principal
 
 Los cambios del proyecto se registran mediante Git, utilizando commits para guardar las distintas versiones de los ejercicios.
