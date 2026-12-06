@@ -1,4 +1,4 @@
-# Nuevo ejercicio creado en una rama
+# Nuevo ejercicio de la unidad 2
 
 def main():
     print("Ejercicio creado en una nueva rama")
