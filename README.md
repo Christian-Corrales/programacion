@@ -35,3 +35,5 @@ Los cambios del proyecto se registran mediante Git, utilizando commits para guar
 Descripción de prueba: versión de conflicto-readme.
 
 Cambios realizados desde GitHub.
+
+Cambios realizados desde VSCodium
