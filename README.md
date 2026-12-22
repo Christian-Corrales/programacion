@@ -1,7 +1,7 @@
 # Ejercicios de Programación
 
 Autor: Christian Corrales  
-Ciclo: Desarrollo de Aplicaciones Web (2.º DAW)
+Ciclo: Desarrollo de Aplicaciones Web (1.º DAW)
 
 ## Contenido del repositorio
 
@@ -10,11 +10,11 @@ Este repositorio contiene los ejercicios realizados en el módulo de Programaci�
 | Carpeta | Contenido |
 |---|---|
 | `ut01/` | Ejercicios de la unidad 1. |
-<<<<<<< HEAD
-| `ut02/` | Ejercicios de la unidad 2 y ejercicios actualizados. |
-=======
-| `ut02/` | Ejercicios de la unidad 2 y prácticas nuevas. |
->>>>>>> nueva-funcionalidad
+| `ut02/` | Ejercicios de la unidad 2 y prácticas nuevas y actualizadas. |
+
+## Organización del proyecto
+
+Los ejercicios están separados en carpetas según la unidad a la que pertenecen. Dentro de cada carpeta se encuentran los archivos de Python de cada ejercicio.
 
 ## Cómo ejecutar los ejercicios
 
