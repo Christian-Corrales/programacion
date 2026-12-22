@@ -33,3 +33,5 @@ El entorno virtual no se incluye en el repositorio porque está excluido mediant
 Los cambios del proyecto se registran mediante Git, utilizando commits para guardar las distintas versiones de los ejercicios.
 
 Descripción de prueba: versión de conflicto-readme.
+
+Cambios realizados desde GitHub.
